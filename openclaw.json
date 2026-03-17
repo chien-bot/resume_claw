@@ -1,0 +1,31 @@
+{
+  "gateway": {
+    "port": 18789
+  },
+  "soul": "./SOUL.md",
+  "skills": [
+    "resume-writer: Write and optimize professional resumes",
+    "job-matcher: Match and rank job listings against user profile"
+  ],
+  "mcpServers": {
+    "job-search": {
+      "command": "node",
+      "args": ["./mcp/job-search-server/server.js"],
+      "env": {
+        "SERPAPI_KEY": "${SERPAPI_KEY}"
+      }
+    }
+  },
+  "agents": {
+    "resume-claw": {
+      "name": "ResumeClaw",
+      "description": "Career assistant that writes resumes and finds matching jobs",
+      "soul": "./SOUL.md",
+      "skills": [
+        "resume-writer",
+        "job-matcher"
+      ],
+      "mcpServers": ["job-search"]
+    }
+  }
+}

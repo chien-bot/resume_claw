@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+.DS_Store
+.claude/
+
+# Output files (generated, not source)
+output/*.docx
+output/*.pdf
+output/*.html
+output/*.png
+output/*.json
+
+# Keep output dir
+!output/.gitkeep
